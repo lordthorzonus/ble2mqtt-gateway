@@ -35,7 +35,7 @@
         "lodash": "4.18.1",
         "lodash.snakecase": "4.1.1",
         "luxon": "3.7.2",
-        "mqtt": "5.16.1",
+        "mqtt": "5.17.0",
         "uuid": "14.0.3",
         "winston": "3.19.0",
         "zod": "4.6.7"
@@ -52,7 +52,7 @@
         "@types/ws": "8.18.2",
         "@vitest/coverage-v8": "5.1.2",
         "fast-check": "4.11.0",
-        "oxfmt": "0.80.0",
+        "oxfmt": "0.81.0",
         "oxlint": "1.95.0",
         "oxlint-tsgolint": "7.0.2009",
         "tsx": "4.23.15",
