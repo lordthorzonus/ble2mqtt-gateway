@@ -27,10 +27,10 @@
     "author": "Juuso Leinonen",
     "license": "MIT",
     "dependencies": {
-        "@effect/platform-node": "4.2.0",
+        "@effect/platform-node": "4.2.1",
         "@stoprocent/noble": "2.8.0",
         "dotenv": "18.0.10",
-        "effect": "4.2.0",
+        "effect": "4.2.1",
         "js-yaml": "5.5.1",
         "lodash": "4.18.1",
         "lodash.snakecase": "4.1.1",
