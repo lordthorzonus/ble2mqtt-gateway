@@ -48,7 +48,7 @@
         "@types/lodash.snakecase": "4.1.9",
         "@types/luxon": "3.7.6",
         "@types/noble": "0.0.44",
-        "@types/node": "22.20.7",
+        "@types/node": "22.20.8",
         "@types/ws": "8.18.2",
         "@vitest/coverage-v8": "5.1.2",
         "fast-check": "4.11.0",
