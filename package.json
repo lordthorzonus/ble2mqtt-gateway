@@ -51,12 +51,12 @@
         "@types/node": "22.20.8",
         "@types/ws": "8.18.2",
         "@vitest/coverage-v8": "5.1.2",
-        "fast-check": "4.11.0",
+        "fast-check": "4.11.1",
         "oxfmt": "0.83.0",
         "oxlint": "1.97.0",
         "oxlint-tsgolint": "7.0.2009",
         "tsx": "4.23.16",
-        "typescript": "7.0.2",
+        "typescript": "7.1.2",
         "vitest": "5.1.2"
     }
 }
